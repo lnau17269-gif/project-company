@@ -1,8 +1,10 @@
+/* Wadah utama berpusat dengan lebar maksimal 1160px dan margin samping responsif */
 .container {
   width: min(1160px, calc(100% - 48px));
   margin-inline: auto;
 }
 
+/* Header menempel di bagian atas layar dengan efek kaca buram (backdrop blur) */
 .site-header {
   position: sticky;
   top: 0;
@@ -12,6 +14,7 @@
   backdrop-filter: blur(16px);
 }
 
+/* Bilah navigasi utama dengan tata letak horizontal sejajar tengah */
 .navbar {
   min-height: 78px;
   display: flex;
@@ -19,6 +22,7 @@
   justify-content: space-between;
 }
 
+/* Gaya teks dan ikon logo brand */
 .brand {
   display: inline-flex;
   align-items: center;
@@ -29,6 +33,7 @@
   letter-spacing: -0.06em;
 }
 
+/* Kotak ikon/inisial brand berbentuk persegi membulat */
 .brand-mark {
   display: grid;
   width: 36px;
@@ -41,10 +46,12 @@
   letter-spacing: -0.04em;
 }
 
+/* Warna aksen biru pada bagian nama brand */
 .brand-accent {
   color: #3157e8;
 }
 
+/* Daftar tautan navigasi horizontal */
 .nav-list {
   display: flex;
   align-items: center;
@@ -54,6 +61,7 @@
   list-style: none;
 }
 
+/* Tautan navigasi standar dengan transisi warna saat hover */
 .nav-link {
   color: #58657a;
   font-size: 0.92rem;
@@ -61,10 +69,12 @@
   transition: color 160ms ease;
 }
 
+/* Mengubah warna tautan navigasi saat diarahkan kursor */
 .nav-link:hover {
   color: #3157e8;
 }
 
+/* Tombol call-to-action (CTA) berbentuk kapsul pada navigasi */
 .nav-cta {
   display: inline-flex;
   align-items: center;
@@ -78,12 +88,14 @@
   transition: border-color 160ms ease, color 160ms ease, transform 160ms ease;
 }
 
+/* Efek angkat ringan dan perubahan warna pada tombol CTA navigasi saat hover */
 .nav-cta:hover {
   transform: translateY(-1px);
   border-color: #3157e8;
   color: #3157e8;
 }
 
+/* Tombol hamburger menu yang disembunyikan pada layar desktop */
 .menu-toggle {
   display: none;
   width: 42px;
@@ -95,6 +107,7 @@
   cursor: pointer;
 }
 
+/* Garis-garis pembentuk ikon menu mobile */
 .menu-toggle span {
   display: block;
   height: 2px;
@@ -103,6 +116,7 @@
   background: #192844;
 }
 
+/* Bagian hero utama dengan gradien radial dan latar belakang terang */
 .hero-section {
   position: relative;
   overflow: hidden;
@@ -112,6 +126,7 @@
     linear-gradient(180deg, #fbfcff 0%, #fff 100%);
 }
 
+/* Tata letak dua kolom pada bagian hero (teks di kiri, ilustrasi/kartu di kanan) */
 .hero-layout {
   display: grid;
   grid-template-columns: 1.03fr 0.97fr;
@@ -119,11 +134,13 @@
   gap: 50px;
 }
 
+/* Kontainer konten teks hero agar berada di atas latar dekoratif */
 .hero-content {
   position: relative;
   z-index: 1;
 }
 
+/* Label kecil uppercase di atas judul utama */
 .eyebrow {
   display: flex;
   align-items: center;
@@ -137,6 +154,7 @@
   text-transform: uppercase;
 }
 
+/* Titik indikator hijau kecil dengan efek glow di sebelah teks eyebrow */
 .eyebrow-dot {
   width: 8px;
   height: 8px;
@@ -145,6 +163,7 @@
   box-shadow: 0 0 0 4px rgba(101, 199, 154, 0.14);
 }
 
+/* Judul utama (H1) pada bagian hero dengan ukuran font fluid */
 .hero-content h1 {
   max-width: 640px;
   margin: 0;
@@ -155,11 +174,13 @@
   line-height: 1.06;
 }
 
+/* Penyorotan warna biru pada kata/bagian tertentu di judul hero dan section */
 .hero-content h1 span,
 .section-heading span {
   color: #3157e8;
 }
 
+/* Paragraf deskripsi pendukung pada bagian hero */
 .hero-description {
   max-width: 510px;
   margin: 23px 0 0;
@@ -168,6 +189,7 @@
   line-height: 1.8;
 }
 
+/* Wadah tombol aksi utama dan sekunder pada hero */
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -176,6 +198,7 @@
   margin-top: 31px;
 }
 
+/* Gaya dasar tombol */
 .button {
   display: inline-flex;
   min-height: 49px;
@@ -192,30 +215,36 @@
   transition: transform 170ms ease, box-shadow 170ms ease, background 170ms ease;
 }
 
+/* Efek naik saat tombol diarahkan kursor */
 .button:hover {
   transform: translateY(-2px);
 }
 
+/* Gaya tombol utama berwarna biru dengan bayangan */
 .button-primary {
   background: #3157e8;
   box-shadow: 0 10px 24px rgba(49, 87, 232, 0.2);
   color: white;
 }
 
+/* Warna dan bayangan tombol utama saat di-hover */
 .button-primary:hover {
   background: #2448cf;
   box-shadow: 0 13px 27px rgba(49, 87, 232, 0.28);
 }
 
+/* Gaya tombol sekunder transparan/halus */
 .button-quiet {
   background: transparent;
   color: #3e4c63;
 }
 
+/* Latar belakang halus saat tombol sekunder di-hover */
 .button-quiet:hover {
   background: #f1f4fb;
 }
 
+/* Baris social proof / bukti pengguna di bawah tombol hero */
 .hero-proof {
   display: flex;
   align-items: center;
@@ -226,11 +255,13 @@
   font-weight: 600;
 }
 
+/* Kelompok avatar/inisial yang saling bertumpuk tipis */
 .proof-avatars {
   display: inline-flex;
   padding-left: 4px;
 }
 
+/* Gaya lingkaran avatar/inisial pertama */
 .proof-avatars i {
   display: grid;
   width: 28px;
@@ -246,16 +277,19 @@
   font-weight: 800;
 }
 
+/* Variasi warna avatar kedua */
 .proof-avatars i:nth-child(2) {
   background: #e4f4eb;
   color: #30845c;
 }
 
+/* Variasi warna avatar ketiga */
 .proof-avatars i:nth-child(3) {
   background: #f6e9df;
   color: #bd724b;
 }
 
+/* Area visual di sisi kanan hero untuk menampung kartu dashboard dan elemen dekoratif */
 .hero-visual {
   position: relative;
   display: grid;
@@ -263,6 +297,7 @@
   place-items: center;
 }
 
+/* Lingkaran orbit dekoratif luar */
 .visual-orbit {
   position: absolute;
   width: min(400px, 90%);
@@ -271,12 +306,14 @@
   border-radius: 50%;
 }
 
+/* Lingkaran orbit dekoratif dalam dengan garis putus-putus */
 .orbit-two {
   width: min(320px, 74%);
   border-style: dashed;
   border-color: rgba(49, 87, 232, 0.13);
 }
 
+/* Kartu pratinjau dashboard dengan sedikit kemiringan dan bayangan lembut */
 .dashboard-card {
   position: relative;
   z-index: 1;
@@ -289,6 +326,7 @@
   transform: rotate(-3deg);
 }
 
+/* Baris status bagian atas kartu dashboard */
 .dashboard-top {
   display: flex;
   align-items: center;
@@ -298,6 +336,7 @@
   font-weight: 700;
 }
 
+/* Titik hijau status pada kartu dashboard */
 .dashboard-dot {
   width: 8px;
   height: 8px;
@@ -305,12 +344,14 @@
   background: #65c79a;
 }
 
+/* Ikon titik tiga menu di kanan atas kartu dashboard */
 .dashboard-menu {
   margin-left: auto;
   color: #afb8c8;
   letter-spacing: 2px;
 }
 
+/* Judul metrik dan persentase/status di dalam kartu dashboard */
 .dashboard-title {
   display: flex;
   justify-content: space-between;
@@ -320,16 +361,19 @@
   font-weight: 750;
 }
 
+/* Warna hijau pada teks status/persentase di judul dashboard */
 .dashboard-title span {
   color: #65c79a;
 }
 
+/* Subjudul kecil di bawah judul kartu dashboard */
 .dashboard-subtitle {
   margin: 5px 0 0;
   color: #9aa5b8;
   font-size: 0.69rem;
 }
 
+/* Angka metrik utama pada kartu dashboard */
 .dashboard-metric {
   margin-top: 15px;
   color: #25334f;
@@ -338,6 +382,7 @@
   letter-spacing: -0.05em;
 }
 
+/* Teks satuan/keterangan kecil di samping angka metrik */
 .dashboard-metric small {
   color: #98a3b5;
   font-size: 0.65rem;
@@ -345,6 +390,7 @@
   letter-spacing: 0;
 }
 
+/* Kontainer grafik batang mini dengan garis grid horizontal */
 .chart-bars {
   display: flex;
   height: 113px;
@@ -356,6 +402,7 @@
   background: repeating-linear-gradient(to bottom, transparent 0, transparent 27px, #f1f3f8 28px);
 }
 
+/* Batang grafik default */
 .chart-bars i {
   flex: 1;
   height: 28%;
@@ -363,11 +410,13 @@
   background: #dfe6ff;
 }
 
+/* Variasi tinggi dan warna batang grafik berdasarkan urutan */
 .chart-bars i:nth-child(3n + 1) { height: 43%; }
 .chart-bars i:nth-child(3n + 2) { height: 62%; }
 .chart-bars i:nth-child(4n) { height: 84%; background: #718af0; }
 .chart-bars i:nth-child(7) { height: 73%; background: #3157e8; }
 
+/* Label sumbu di bawah grafik batang */
 .chart-labels {
   display: flex;
   justify-content: space-between;
@@ -376,6 +425,7 @@
   font-size: 0.58rem;
 }
 
+/* Kartu catatan melayang di pojok kanan bawah area visual hero */
 .floating-note {
   position: absolute;
   z-index: 2;
@@ -391,6 +441,7 @@
   box-shadow: 0 14px 35px rgba(31, 51, 104, 0.12);
 }
 
+/* Kotak ikon di dalam kartu catatan melayang */
 .note-icon {
   display: grid;
   width: 34px;
@@ -401,22 +452,26 @@
   color: #3157e8;
 }
 
+/* Mengatur teks di dalam kartu catatan agar tersusun ke bawah */
 .floating-note strong,
 .floating-note small {
   display: block;
 }
 
+/* Judul singkat pada kartu catatan melayang */
 .floating-note strong {
   color: #283652;
   font-size: 0.73rem;
 }
 
+/* Keterangan kecil pada kartu catatan melayang */
 .floating-note small {
   margin-top: 2px;
   color: #98a3b5;
   font-size: 0.62rem;
 }
 
+/* Lencana centang hijau melayang di sisi kiri atas area visual hero */
 .floating-check {
   position: absolute;
   top: 39px;
@@ -434,26 +489,31 @@
   font-weight: 800;
 }
 
+/* Padding standar antar bagian halaman dan offset scroll untuk sticky header */
 .section {
   padding: 96px 0;
   scroll-margin-top: 78px;
 }
 
+/* Latar belakang abu-abu keunguan lembut untuk bagian layanan */
 .services-section {
   background: #f7f8fc;
 }
 
+/* Header/pengantar bagian yang dipusatkan */
 .section-intro {
   max-width: 620px;
   margin: 0 auto 42px;
   text-align: center;
 }
 
+/* Menengahkan teks eyebrow pada intro bagian dan menyelaraskannya pada kontak */
 .section-intro .eyebrow,
 .contact-copy .eyebrow {
   justify-content: center;
 }
 
+/* Judul utama setiap bagian */
 .section-heading {
   margin: 0;
   color: #14213d;
@@ -463,6 +523,7 @@
   line-height: 1.15;
 }
 
+/* Paragraf deskripsi bagian */
 .section-description {
   max-width: 540px;
   margin: 14px auto 0;
@@ -471,12 +532,14 @@
   line-height: 1.8;
 }
 
+/* Grid 3 kolom responsif untuk kartu layanan */
 .grid-3 {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
 
+/* Kartu item layanan dengan bayangan halus dan transisi hover */
 .service-card {
   min-height: 220px;
   padding: 27px;
@@ -487,12 +550,14 @@
   transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
 }
 
+/* Efek terangkat dan border biru muda saat kartu layanan di-hover */
 .service-card:hover {
   transform: translateY(-5px);
   border-color: #d7dfff;
   box-shadow: 0 18px 42px rgba(30, 48, 90, 0.09);
 }
 
+/* Wadah ikon pada kartu layanan */
 .service-icon {
   display: grid;
   width: 48px;
@@ -503,293 +568,5 @@
   font-size: 1.35rem;
 }
 
-.service-card:nth-child(2) .service-icon { background: #eaf7f0; }
-.service-card:nth-child(3) .service-icon { background: #fff3e9; }
-
-.service-card h3 {
-  margin: 21px 0 8px;
-  color: #1e2b45;
-  font-size: 1.08rem;
-  letter-spacing: -0.025em;
-}
-
-.service-card p {
-  min-height: 48px;
-  margin: 0;
-  color: #7b879b;
-  font-size: 0.91rem;
-  line-height: 1.7;
-}
-
-.text-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 19px;
-  color: #3157e8;
-  font-size: 0.82rem;
-  font-weight: 750;
-}
-
-.team-section {
-  background: white;
-}
-
-.team-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-  max-width: 900px;
-  margin: 0 auto;
-}
-
-.team-card {
-  padding: 26px;
-  border: 1px solid #e9edf5;
-  border-radius: 18px;
-  background: white;
-  text-align: center;
-}
-
-.team-card img {
-  display: block;
-  width: 112px;
-  height: 112px;
-  margin: 0 auto 19px;
-  border-radius: 50%;
-  object-fit: cover;
-  background: #f2f4f9;
-}
-
-.team-card h4 {
-  margin: 0 0 5px;
-  color: #1e2b45;
-  font-size: 1rem;
-}
-
-.team-card p {
-  margin: 0;
-  color: #8290a4;
-  font-size: 0.86rem;
-}
-
-.contact-section {
-  background: #f7f8fc;
-}
-
-.contact-layout {
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  align-items: center;
-  gap: 70px;
-}
-
-.contact-copy .eyebrow {
-  justify-content: flex-start;
-}
-
-.contact-copy .section-description {
-  margin-inline: 0;
-}
-
-.contact-prompt {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 28px;
-  color: #526079;
-  font-size: 0.87rem;
-  font-weight: 600;
-}
-
-.contact-prompt span {
-  color: #3157e8;
-  font-size: 1.25rem;
-}
-
-.contact-card {
-  padding: 34px;
-  border: 1px solid #e9edf5;
-  border-radius: 20px;
-  background: white;
-  box-shadow: 0 20px 55px rgba(30, 48, 90, 0.07);
-}
-
-.contact-card h3 {
-  margin: 0;
-  color: #1e2b45;
-  font-size: 1.25rem;
-  letter-spacing: -0.035em;
-}
-
-.form-intro {
-  margin: 7px 0 24px;
-  color: #8591a4;
-  font-size: 0.88rem;
-}
-
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-}
-
-.contact-label {
-  margin: 13px 0 7px;
-  color: #49566d;
-  font-size: 0.81rem;
-  font-weight: 700;
-}
-
-.contact-input {
-  width: 100%;
-  min-height: 47px;
-  box-sizing: border-box;
-  padding: 12px 14px;
-  border: 1px solid #e3e8f1;
-  border-radius: 11px;
-  background: #fbfcfe;
-  color: #25334f;
-  font: inherit;
-  font-size: 0.88rem;
-  transition: border-color 160ms ease, box-shadow 160ms ease;
-}
-
-.contact-input::placeholder {
-  color: #a4adbb;
-}
-
-.contact-input:focus {
-  outline: none;
-  border-color: #718af0;
-  box-shadow: 0 0 0 4px rgba(49, 87, 232, 0.1);
-}
-
-.contact-textarea {
-  min-height: 118px;
-  resize: vertical;
-}
-
-.contact-button {
-  align-self: flex-start;
-  margin-top: 21px;
-}
-
-.form-status {
-  margin: 15px 0 0;
-  color: #28734f;
-  font-size: 0.82rem;
-  line-height: 1.6;
-}
-
-.form-note {
-  margin: 12px 0 0;
-  color: #929db0;
-  font-size: 0.73rem;
-  line-height: 1.6;
-}
-
-.footer {
-  padding: 26px 0;
-  background: #14213d;
-  color: #aeb8cc;
-}
-
-.footer-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.footer-brand {
-  color: white;
-  font-size: 1rem;
-}
-
-.footer-brand .brand-mark {
-  width: 30px;
-  height: 30px;
-  border-radius: 10px;
-  background: #4264ed;
-  font-size: 0.9rem;
-}
-
-.footer-brand .brand-accent {
-  color: #8da2ff;
-}
-
-.footer-inner p,
-.back-to-top {
-  margin: 0;
-  color: #aeb8cc;
-  font-size: 0.78rem;
-}
-
-.back-to-top:hover {
-  color: white;
-}
-
-@media (max-width: 850px) {
-  .hero-section { padding: 70px 0 75px; }
-  .hero-layout { grid-template-columns: 1fr 0.9fr; gap: 20px; }
-  .hero-visual { min-height: 330px; }
-  .dashboard-card { padding: 19px; }
-  .floating-note { right: -5px; bottom: 26px; }
-  .section { padding: 76px 0; }
-  .contact-layout { gap: 36px; }
-}
-
-@media (max-width: 680px) {
-  .container { width: min(100% - 36px, 520px); }
-  .navbar { min-height: 68px; }
-  .menu-toggle { display: block; }
-  .nav-list {
-    position: absolute;
-    top: calc(100% + 1px);
-    right: 0;
-    left: 0;
-    display: none;
-    align-items: stretch;
-    gap: 0;
-    padding: 10px 18px 18px;
-    border-bottom: 1px solid #e9edf5;
-    background: white;
-    box-shadow: 0 16px 25px rgba(30, 48, 90, 0.08);
-  }
-  .nav-list.is-open { display: flex; flex-direction: column; }
-  .nav-link { display: block; padding: 13px 4px; }
-  .nav-cta { justify-content: center; margin-top: 8px; }
-  .hero-section { padding: 60px 0 50px; }
-  .hero-layout { grid-template-columns: 1fr; gap: 35px; }
-  .hero-content h1 { font-size: clamp(2.55rem, 12vw, 3.6rem); }
-  .hero-description { font-size: 0.98rem; }
-  .hero-visual { min-height: 310px; }
-  .dashboard-card { width: min(380px, 82%); }
-  .floating-note { right: 3px; bottom: 20px; }
-  .floating-check { top: 20px; left: 11px; }
-  .section { padding: 68px 0; }
-  .section-intro { margin-bottom: 29px; }
-  .grid-3,
-  .team-grid { grid-template-columns: 1fr; gap: 14px; }
-  .service-card { min-height: auto; }
-  .service-card p { min-height: auto; }
-  .team-grid { max-width: 390px; }
-  .team-card { display: grid; grid-template-columns: 76px 1fr; column-gap: 17px; align-items: center; padding: 17px; text-align: left; }
-  .team-card img { grid-row: span 2; width: 76px; height: 76px; margin: 0; }
-  .team-card h4 { align-self: end; }
-  .team-card p { align-self: start; }
-  .contact-layout { grid-template-columns: 1fr; gap: 29px; }
-  .contact-card { padding: 25px 20px; }
-  .footer-inner { flex-wrap: wrap; }
-  .footer-inner p { order: 3; width: 100%; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    transition-duration: 0.01ms !important;
-  }
-}
+/* Warna latar ikon berbeda untuk kartu layanan ke-2 dan ke-3 */
+.service-card:nth-child(2
