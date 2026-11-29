@@ -1,32 +1,52 @@
+/* Variabel dasar global pada elemen root dokumen */
 :root {
+  /* Menetapkan daftar font utama dengan fallback sistem dan sans-serif */
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  /* Warna teks utama default */
   color: #25334f;
+  /* Warna latar belakang utama halaman */
   background: #ffffff;
+  /* Menonaktifkan sintesis tebal/miring otomatis oleh browser */
   font-synthesis: none;
+  /* Mengoptimalkan kerapatan dan keterbacaan teks */
   text-rendering: optimizeLegibility;
+  /* Memperhalus perenderan font pada WebKit/Chrome/Safari */
   -webkit-font-smoothing: antialiased;
+  /* Memperhalus perenderan font pada Firefox/macOS */
   -moz-osx-font-smoothing: grayscale;
+  /* Mengaktifkan penyesuaian ukuran optik font variabel secara otomatis */
   font-optical-sizing: auto;
+  /* Ketebalan huruf default */
   font-weight: 400;
+  /* Mengaktifkan scroll halus saat berpindah ke anchor/bagian halaman */
   scroll-behavior: smooth;
+  /* Menetapkan skema warna terang untuk elemen bawaan browser */
   color-scheme: light;
 }
 
+/* Menerapkan box-sizing border-box ke seluruh elemen */
 * {
   box-sizing: border-box;
 }
 
+/* Pengaturan dasar elemen html */
 html {
+  /* Lebar minimum halaman agar tata letak tetap terjaga pada layar sangat kecil */
   min-width: 320px;
+  /* Memberi jarak offset scroll atas sesuai tinggi header (78px) */
   scroll-padding-top: 78px;
 }
 
+/* Pengaturan dasar elemen body */
 body {
   min-width: 320px;
+  /* Tinggi minimum setara satu layar penuh */
   min-height: 100vh;
+  /* Menghilangkan margin bawaan browser */
   margin: 0;
 }
 
+/* Menyamakan keluarga font pada body dan elemen interaktif formulir */
 body,
 button,
 input,
@@ -34,27 +54,25 @@ textarea {
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
+/* Menghilangkan garis bawah default dan mewariskan warna teks pada tautan */
 a {
   color: inherit;
   text-decoration: none;
 }
 
+/* Menghilangkan sorotan ketukan (tap highlight) abu-abu bawaan perangkat sentuh */
 button,
 a {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* Menampilkan garis fokus (focus ring) yang jelas saat navigasi menggunakan keyboard */
 a:focus-visible,
 button:focus-visible {
   outline: 3px solid rgba(49, 87, 232, 0.45);
   outline-offset: 3px;
 }
 
+/* Wadah utama aplikasi React agar mengisi minimal satu tinggi layar penuh */
 #root {
-  min-height: 100vh;
-}
-
-::selection {
-  background: #dfe6ff;
-  color: #14213d;
-}
+  min-height: 10
